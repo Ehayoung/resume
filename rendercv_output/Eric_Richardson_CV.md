@@ -53,6 +53,16 @@ Jan 2018 – Jan 2020
 
 
 
+## **Assistant Manager**, Panera Bread -- Central Florida
+
+Jan 2015 – Jan 2018
+
+- Managed high-volume retail operations, providing exceptional direct-to-customer service and rapid conflict resolution.
+
+- Led front-of-house staff while maintaining strict corporate quality, communication, and operational standards.
+
+
+
 # Projects
 ## **Self-Hosted Infrastructure Lab**
 

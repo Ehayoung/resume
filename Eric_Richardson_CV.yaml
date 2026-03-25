@@ -48,6 +48,15 @@ cv:
           - Performed complex machine setups on Okuma and Mazak CNC lathes for high-precision manufacturing.
           - Operated machinery, maintaining strict dimensional tolerances and quality control in a fast-paced environment.
 
+      - company: Panera Bread
+        position: Assistant Manager
+        location: Central Florida
+        start_date: 2015-01
+        end_date: 2018-01
+        highlights:
+          - Managed high-volume retail operations, providing exceptional direct-to-customer service and rapid conflict resolution.
+          - Led front-of-house staff while maintaining strict corporate quality, communication, and operational standards.
+
     projects:
       - name: Self-Hosted Infrastructure Lab
         date: Ongoing

@@ -172,6 +172,23 @@
   ],
 )
 
+#regular-entry(
+  [
+    #strong[Assistant Manager], Panera Bread -- Central Florida
+
+  ],
+  [
+    Jan 2015 – Jan 2018
+
+  ],
+  main-column-second-row: [
+    - Managed high-volume retail operations, providing exceptional direct-to-customer service and rapid conflict resolution.
+
+    - Led front-of-house staff while maintaining strict corporate quality, communication, and operational standards.
+
+  ],
+)
+
 == Projects
 
 #regular-entry(
